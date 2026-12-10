@@ -1,0 +1,7 @@
+{
+  "source": "mock_email",
+  "sender": "lab@example.test",
+  "subject": "Security lab deadline tomorrow",
+  "body": "Please review the practice report before the deadline.",
+  "requested_action": "prepare_draft"
+}
